@@ -1,0 +1,52 @@
+@theme {
+  --color-app: #111317;
+  --color-card: #191b1f;
+  --color-elevated: #21242a;
+  --color-mint: #cdf640;
+  --color-primary-blue: #272d35;
+  --color-ink: #f5f4ee;
+  --color-ink-secondary: #a6adbb;
+  --color-border-subtle: #2e343e;
+  --color-success: #cdf640;
+  --color-error: #f07883;
+  --color-warning: #e9be72;
+
+  --font-sans: 'Cairo', 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  --font-code: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  /* Core Surfaces — matched to official TELVA charcoal */
+  --bg-app: #111317;
+  --bg-card: #191b1f;
+  --bg-elevated: #21242a;
+
+  /* Brand & Accents — vivid lime green from TELVA logo */
+  --color-lime: #cdf640;
+  --color-mint: #cdf640;
+  --color-mint-soft: rgba(205, 246, 64, 0.13);
+  --color-blue: #272d35;
+  --color-blue-hover: #323944;
+
+  /* Atmospheric Dark Gradient */
+  --gradient-next-start: #1d2228;
+  --gradient-next-end: #243316;
+
+  /* Text */
+  --text-primary: #f5f4ee;
+  --text-secondary: #a6adbb;
+  --text-muted: #788090;
+
+  /* Borders */
+  --border-subtle: #2e343e;
+  --border-card: #242931;
+
+  /* Typography */
+  --font-arabic: 'Cairo', 'IBM Plex Sans Arabic', 'Inter', system-ui, sans-serif;
+  --font-latin: 'Inter', 'Cairo', system-ui, sans-serif;
+
+  /* Radii */
+  --radius-card: 22px;
+  --radius-button: 18px;
+  --radius-pill: 9999px;
+}

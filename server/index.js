@@ -1,21 +1,13 @@
-const express = require("express");
-const cors = require("cors");
-require("dotenv").config();
+const fs = require('node:fs');
+const path = require('node:path');
 
-const app = express();
+const distEntry = path.join(__dirname, 'dist', 'index.js');
 
-// Middleware
-app.use(cors());
-app.use(express.json());
+if (!fs.existsSync(distEntry)) {
+  console.error(
+    '[server] dist/index.js not found. Run "npm run dev" for TypeScript dev mode or "npm run build && npm start".',
+  );
+  process.exit(1);
+}
 
-// Test Route
-app.get("/", (req, res) => {
-    res.send("Server is running successfully!");
-});
-
-// Server Port
-const PORT = process.env.PORT || 5000;
-
-app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
-});
+require(distEntry);
